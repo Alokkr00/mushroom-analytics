@@ -9,7 +9,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 > **A real-world freelance analytics case study and extended modern data stack implementation for an urban indoor mushroom cultivation business.**  
-> Built to bridge the gap between operational clipboards, biological yield modeling, and bottom-line commercial cash flow.
+> Built to bridge the gap between operational clipboards, biological yield modeling, and bottom-line commercial cash flow.  
+> **Portfolio:** [alokkr00.github.io/Portfolio](https://alokkr00.github.io/Portfolio/#projects) | **LinkedIn:** [Alok Kumar](https://www.linkedin.com/in/alok-kumar-data-analyst/)
 
 ---
 
